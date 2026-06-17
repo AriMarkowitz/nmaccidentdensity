@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NM Accident Density</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <div id="map"></div>
+    <div id="viz-overlay"></div>
+
+    <div id="title-card">
+      <h1 id="title-text">NM Collision Density</h1>
+      <div id="title-subtitle">Search a road to see fatal crash density along it</div>
+    </div>
+
+    <div id="search-bar">
+      <input
+        id="route-input"
+        type="text"
+        placeholder="I-25 · US-285 · NM-14 · Cerrillos Rd Santa Fe…"
+        autocomplete="off"
+      />
+      <button id="search-btn">Search</button>
+      <div id="autocomplete-list"></div>
+    </div>
+
+    <button id="upload-btn">
+      Load crash data (CSV / GeoJSON)
+      <input id="upload-input" type="file" accept=".csv,.geojson,.json" />
+    </button>
+
+    <div id="stats-pill"></div>
+    <div id="tooltip"></div>
+
+    <div id="loading">
+      <div class="spinner"></div>
+      <span id="loading-msg">Fetching data…</span>
+    </div>
+
+    <div id="error-msg"></div>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
