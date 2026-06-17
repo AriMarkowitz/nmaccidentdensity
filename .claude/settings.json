@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:visquill.com)",
+      "WebFetch(domain:www.npmjs.com)",
+      "Bash(npm info *)",
+      "Read(//private/tmp/visquill-explore/**)",
+      "Bash(tar -xzf visquill-visquill-gdk-1.0.0.tgz)",
+      "Read(//tmp/visquill-explore/package/**)",
+      "Read(//private/tmp/visquill-explore/package/**)",
+      "Bash(npm --version)",
+      "Bash(npm create *)",
+      "Bash(npm install *)",
+      "Bash(npm audit *)",
+      "Bash(curl -s http://localhost:5173/)",
+      "Bash(kill %1)",
+      "WebFetch(domain:services1.arcgis.com)",
+      "Bash(npm search *)",
+      "WebFetch(domain:crash.dot.nm.gov)"
+    ]
+  }
+}
